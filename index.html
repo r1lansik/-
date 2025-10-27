@@ -1,32 +1,28 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <title>Alibaba Феди</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Starth</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header>
-    <h1>Alibaba Феди</h1>
-    <input type="text" placeholder="Поиск товаров..." />
+    <h1>The Starth</h1>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="add-product.html" id="addLink">Добавить товар</a>
+    </nav>
+    <input type="text" id="searchInput" placeholder="Поиск товара..." />
+    <div class="user-info">
+      <a href="register.html" id="userName"></a>
+      <img id="userAvatar" src="" alt="avatar" />
+    </div>
   </header>
 
-  <section class="catalog">
-    <div class="product-card">
-      <img src="https://cdn.discordapp.com/attachments/989030812160757770/1429530644735856743/image.png?ex=68f679a9&is=68f52829&hm=a86c818bab2c0e41e783fe4cfc773eb1ee9a6a3121fba42d2a67785de265fa63">
-      <h2>Аза</h2>
-      <h3>-200$</h3>
-      <p>Хуйсос</p>
-      <button>Купить</button>
-    </div>
-    <div class="product-card">
-      <img src="https://cdn.discordapp.com/attachments/989030812160757770/1429531176468615278/image.png?ex=68f67a27&is=68f528a7&hm=9b368fe516d68e914e261e5e0a8f6f27502e25af15f06b105277f73159270d27">
-      <h2>Жава</h2>
-      <h3>-300$</h3>
-      <p>Долбаёб ебанный</p>
-      <button>Купить</button>
-    </div>
-  </section>
+  <main>
+    <section class="product-list" id="productList"></section>
+  </main>
 
   <script src="script.js"></script>
 </body>
